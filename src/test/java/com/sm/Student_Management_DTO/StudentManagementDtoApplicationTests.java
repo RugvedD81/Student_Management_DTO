@@ -1,0 +1,13 @@
+package com.sm.Student_Management_DTO;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class StudentManagementDtoApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}
